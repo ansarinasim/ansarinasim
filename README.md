@@ -14,12 +14,7 @@ I'm a passionate **Full-Stack JavaScript Developer** specializing in **MERN** an
 - Design responsive UIs with **Tailwind CSS**
 - Work across full product lifecycles — from concept to deployment
 
-### 📫 Let’s Connect!
-- 🌐 [Portfolio]()
-- 💼 [LinkedIn](https://in.linkedin.com/in/mdnasimansari)
-- 🐦 [Twitter](https://twitter.com/yourusername)
 
----
 
 > “Code is like humor. When you have to explain it, it’s bad.” – Cory House
 
