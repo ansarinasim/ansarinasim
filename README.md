@@ -15,8 +15,8 @@ I'm a passionate **Full-Stack JavaScript Developer** specializing in **MERN** an
 - Work across full product lifecycles — from concept to deployment
 
 ### 📫 Let’s Connect!
-- 🌐 [Portfolio](https://yourportfolio.com)
-- 💼 [LinkedIn](https://linkedin.com/in/yourusername)
+- 🌐 [Portfolio](https://developernasim.netlify.app/)
+- 💼 [LinkedIn](https://in.linkedin.com/in/mdnasimansari)
 - 🐦 [Twitter](https://twitter.com/yourusername)
 
 ---
